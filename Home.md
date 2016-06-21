@@ -1,8 +1,8 @@
 Welcome to the cf-uaac wiki!
 
 # Installation:
-
-## Windows:
+There has not been much information about what needs to be installed before you run "gem install cf-uaac", so here are some pre-reqs.
+### Windows:
 
 1. Download and install RubyGems (http://rubyinstaller.org/) (Download the installer AND the devkit)
 2. Installer: Run the installer. Make sure you tick all of the boxes regarding the PATH and stuff.
